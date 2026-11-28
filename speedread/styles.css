@@ -80,7 +80,7 @@ h1 em,h2 em{color:var(--sage)}
 .landing .site-footer{margin-top:0}
 
 /* Privacy policy ------------------------------------------------------ */
-.legal-content{max-width:760px;margin:40px auto 0;padding:40px 48px 32px;border:1px solid var(--hairline);border-radius:24px;background:var(--card);box-shadow:0 18px 40px rgba(35,56,49,.07)}
+.legal-content{width:min(760px,calc(100% - 32px));margin:40px auto 0;padding:40px 48px 32px;border:1px solid var(--hairline);border-radius:24px;background:var(--card);box-shadow:0 18px 40px rgba(35,56,49,.07)}
 .legal-content h1{margin:0 0 8px;font-size:clamp(36px,7vw,52px)}
 .legal-content h2{margin:40px 0 10px;padding-top:24px;border-top:1px solid var(--hairline);font-size:26px}
 .legal-content h3{margin:24px 0 6px;font-size:20px}

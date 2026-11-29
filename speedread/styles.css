@@ -88,7 +88,7 @@ h1 em,h2 em{color:var(--sage)}
 .legal-content ul{padding-left:22px}
 .effective{margin:0 0 24px;color:var(--muted);font:500 13px var(--mono)}
 .legal-footer-note{margin-top:40px;color:var(--muted);font-size:14px}
-:lang(zh-Hans) h1 em,:lang(zh-Hans) h2 em{font-style:normal}
+:lang(zh-Hans) em{font-style:normal}
 
 @media (max-width:860px){
   .split,.split.even{grid-template-columns:minmax(0,1fr);gap:32px}
